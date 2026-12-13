@@ -24,7 +24,7 @@ steps:
 
   - number: "03"
     title: "Get the commercial license"
-    summary: "Read and make sure you understand and agree to comply with the terms of the Print & Profit membership. After joining, email me so we can get you set up with your new perks!"
+    summary: "Read and make sure you understand and agree to comply with the terms of the Print & Profit membership. After joining, email me so I can get you set up with your new perks!"
     considerations:
       - "Review the full Print & Profit Commercial Use License terms"
       - "Ask any questions via email or the contact form on the Connect page"
