@@ -1,0 +1,58 @@
+title: "Karen Chau Designs"
+tagline: "Cute, playful, and FUNctional 3D prints, tutorials, and creative products."
+description: "Become an authorized seller of physical 3D prints of Karen Chau Designs models with a monthly Print & Profit commercial membership."
+author: "Karen Chau Designs"
+email: "karen@karenchaudesigns.com"
+# url and baseurl are intentionally omitted so GitHub Pages' jekyll-github-metadata
+# automatically sets baseurl: /website-sell on karenchaudesigns.github.io/website-sell/
+# and switches to url: https://sell.karenchaudesigns.com, baseurl: "" once the custom domain is added.
+google_analytics: "G-8TLLF9DCXE"
+
+markdown: kramdown
+permalink: pretty
+
+plugins:
+  - jekyll-sitemap
+  - jekyll-redirect-from
+
+# Production custom-domain cross-site & section URL registry.
+links:
+  main: "https://www.karenchaudesigns.com/"
+  models: "https://models.karenchaudesigns.com"
+  blog: "https://blog.karenchaudesigns.com/"
+  learn: "https://learn.karenchaudesigns.com/"
+  twitch_overlays: "https://blog.karenchaudesigns.com/twitch/overlays/"
+  sell: "/"
+  sell_license: "/license/"
+  shop: "https://shop.karenchaudesigns.com/"
+  shop_zazzle: "https://shop.karenchaudesigns.com/zazzle/"
+  shop_3d_prints: "https://shop.karenchaudesigns.com/3d-printed-products/"
+  shop_supplies: "https://shop.karenchaudesigns.com/supplies/"
+  shop_filament: "https://shop.karenchaudesigns.com/filament/"
+  shop_promo_codes: "https://shop.karenchaudesigns.com/promo-codes/"
+  connect: "https://www.karenchaudesigns.com/connect/"
+  about: "https://www.karenchaudesigns.com/about/"
+  privacy: "https://www.karenchaudesigns.com/legal/privacy-policy/"
+  disclaimer: "https://www.karenchaudesigns.com/legal/disclaimer/"
+
+# Preview overrides used automatically when built on *.github.io or with a non-empty baseurl.
+preview_links:
+  main: "https://karenchaudesigns.github.io/website/"
+  learn: "https://karenchaudesigns.github.io/website-learn/"
+  shop: "https://karenchaudesigns.github.io/website-shop/"
+  shop_zazzle: "https://karenchaudesigns.github.io/website-shop/zazzle/"
+  shop_3d_prints: "https://karenchaudesigns.github.io/website-shop/3d-printed-products/"
+  shop_supplies: "https://karenchaudesigns.github.io/website-shop/supplies/"
+  shop_filament: "https://karenchaudesigns.github.io/website-shop/filament/"
+  shop_promo_codes: "https://karenchaudesigns.github.io/website-shop/promo-codes/"
+  connect: "https://karenchaudesigns.github.io/website/connect/"
+  about: "https://karenchaudesigns.github.io/website/about/"
+  privacy: "https://karenchaudesigns.github.io/website/legal/privacy-policy/"
+  disclaimer: "https://karenchaudesigns.github.io/website/legal/disclaimer/"
+
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - README.md
+  - node_modules
+  - vendor
