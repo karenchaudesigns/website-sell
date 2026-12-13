@@ -18,7 +18,7 @@ plugins:
 # Production custom-domain cross-site & section URL registry.
 links:
   main: "https://www.karenchaudesigns.com/"
-  models: "https://models.karenchaudesigns.com"
+  models: "https://models.karenchaudesigns.com/"
   blog: "https://blog.karenchaudesigns.com/"
   learn: "https://learn.karenchaudesigns.com/"
   twitch_overlays: "https://blog.karenchaudesigns.com/twitch/overlays/"
