@@ -82,6 +82,13 @@ platforms:
     icon: "makerworld"
     price: "$10/mo"
     note: "MakerWorld Commercial Membership"
+    plans:
+      - label: "Monthly"
+        price: "$10"
+      - label: "Quarterly"
+        price: "$27"
+      - label: "Yearly"
+        price: "$96"
     url: "https://makerworld.com/@KCD3D#commercial-membership-open"
   - name: "Printables"
     icon: "printables"
