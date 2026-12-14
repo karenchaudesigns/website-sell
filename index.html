@@ -156,7 +156,7 @@ redirect_from:
                 </div>
               {% endif %}
             </div>
-            <div class="platform-price">{{ p.price }}{% if p.plans %}<small>starting at</small>{% endif %}</div>
+            <div class="platform-price">{% if p.plans %}<small>starting at</small>{% endif %}{{ p.price }}</div>
             <a href="{{ p.url }}" target="_blank" rel="noopener noreferrer" class="btn btn--primary btn--sm">Join &rarr;</a>
           </li>
         {% endfor %}
