@@ -136,22 +136,31 @@ redirect_from:
       <a href="{% include link-url.html key='sell_license' %}" class="btn btn--soft btn--sm">See Print &amp; Profit License Terms &rarr;</a>
     </div>
 
-    <div class="platforms-grid">
-      {% for p in site.data.sell.platforms %}
-        <article class="platform-card{% if p.badge %} platform-card--featured{% endif %}">
-          <div class="platform-card-top">
-            <h3 class="platform-title-with-icon">{% if p.icon %}<span class="brand-icon-badge brand-icon-badge--sm" data-brand="{{ p.icon }}" aria-hidden="true">{% include brand-icon.html name=p.icon size="sm" %}</span>{% endif %}<span>{{ p.name }}</span></h3>
-            {% if p.badge %}
-              <span class="pill pill--shop">{{ p.badge }}</span>
-            {% else %}
-              <span class="pill pill--sell">Monthly</span>
-            {% endif %}
-          </div>
-          <div class="platform-price">{{ p.price }}</div>
-          <p class="platform-note">{{ p.note }}</p>
-          <a href="{{ p.url }}" target="_blank" rel="noopener noreferrer" class="btn btn--primary btn--sm">Join on {{ p.name }} &rarr;</a>
-        </article>
-      {% endfor %}
+    <div class="platform-panel">
+      <ul class="platform-list">
+        {% for p in site.data.sell.platforms %}
+          <li class="platform-row{% if p.badge %} platform-row--featured{% endif %}">
+            <span class="brand-icon-badge brand-icon-badge--sm" data-brand="{{ p.icon }}" aria-hidden="true">{% include brand-icon.html name=p.icon size="sm" %}</span>
+            <div class="platform-row-info">
+              <div class="platform-row-name">
+                <strong>{{ p.name }}</strong>
+                {% if p.badge %}<span class="pill pill--shop">{{ p.badge }}</span>{% endif %}
+              </div>
+              <span class="platform-note">{{ p.note }}</span>
+              {% if p.plans %}
+                <div class="platform-plans" aria-label="{{ p.name }} plan options">
+                  {% for plan in p.plans %}
+                    <span class="plan-chip"><span class="plan-chip-label">{{ plan.label }}</span> {{ plan.price }}</span>
+                  {% endfor %}
+                  <span class="plan-chip-hint">Longer plans save you money</span>
+                </div>
+              {% endif %}
+            </div>
+            <div class="platform-price">{{ p.price }}{% if p.plans %}<small>starting</small>{% endif %}</div>
+            <a href="{{ p.url }}" target="_blank" rel="noopener noreferrer" class="btn btn--primary btn--sm">Join &rarr;</a>
+          </li>
+        {% endfor %}
+      </ul>
     </div>
 
     <div class="callout-box" style="margin-top: 1.5rem;">
