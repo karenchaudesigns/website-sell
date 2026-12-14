@@ -1,4 +1,4 @@
-# Karen Chau Designs — Sell (`sell.karenchaudesigns.com`)
+# Karen Chau Designs -- Sell (`sell.karenchaudesigns.com`)
 
 Dedicated subdomain repository for the **Karen Chau Designs** Print & Profit commercial licensing program, membership tiers, and commercial license terms, built with Jekyll for GitHub Pages.
 
