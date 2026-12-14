@@ -80,7 +80,7 @@ platforms:
     url: "https://www.patreon.com/c/karenchaudesigns/membership"
   - name: "MakerWorld"
     icon: "makerworld"
-    price: "$10/mo"
+    price: "$8/mo"
     note: "MakerWorld Commercial Membership"
     plans:
       - label: "Monthly"
@@ -88,7 +88,7 @@ platforms:
       - label: "Quarterly"
         price: "$27"
       - label: "Yearly"
-        price: "$96"
+        price: "$96 ($8/mo)"
     url: "https://makerworld.com/@KCD3D#commercial-membership-open"
   - name: "Printables"
     icon: "printables"
